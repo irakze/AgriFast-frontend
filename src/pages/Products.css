@@ -1,0 +1,188 @@
+.products {
+  text-align: left;
+  padding: 2rem 1.25rem;
+}
+
+.products-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.products-header h2 {
+  font-size: clamp(2rem, 3vw, 2.4rem);
+  margin: 0;
+  color: #166534;
+}
+
+.products-subtitle {
+  margin: 0.5rem 0 0;
+  color: #3d5941;
+}
+
+.products-meta {
+  color: #6b8e6f;
+  font-size: 0.95rem;
+}
+
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.filter-bar input,
+.filter-bar select {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  border: 2px solid #dcfce7;
+  background: #f9fdf6;
+  color: #166534;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.filter-bar input::placeholder {
+  color: #86efac;
+}
+
+.filter-bar input:focus,
+.filter-bar select:focus {
+  border-color: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.15);
+}
+
+.status-message {
+  margin: 0 0 1rem;
+  color: #166534;
+  font-weight: 700;
+  background: #dcfce7;
+  padding: 1rem;
+  border-radius: 12px;
+  border-left: 4px solid #22c55e;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #dcfce7;
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(34, 197, 94, 0.18);
+  border-color: #bbf7d0;
+}
+
+.card img {
+  width: 100%;
+  min-height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  display: grid;
+  gap: 1rem;
+  padding: 1.25rem;
+}
+
+.product-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #dcfce7 0%, #fef3c7 100%);
+  color: #166534;
+  text-transform: capitalize;
+  font-size: 0.82rem;
+  font-weight: 700;
+  width: fit-content;
+}
+
+.card-body h3 {
+  margin: 0;
+  color: #166534;
+  font-size: 1.1rem;
+}
+
+.card-description {
+  margin: 0;
+  color: #3d5941;
+  line-height: 1.65;
+  font-size: 0.95rem;
+}
+
+.card-price {
+  margin: 0;
+  color: #166534;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.empty-state {
+  margin: 1.5rem 0;
+  color: #3d5941;
+  font-weight: 600;
+  text-align: center;
+  padding: 3rem 1.5rem;
+  background: #f0fdf4;
+  border-radius: 16px;
+  border: 2px dashed #dcfce7;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 12px;
+  padding: 0.95rem 1.2rem;
+  cursor: pointer;
+  font-weight: 700;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.button-primary {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.3);
+}
+
+.button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.4);
+}
+
+.button-secondary {
+  background: #f0fdf4;
+  color: #166534;
+  border: 2px solid #dcfce7;
+}
+
+.button-secondary:hover {
+  background: #dcfce7;
+  border-color: #bbf7d0;
+}
+
+@media (max-width: 900px) {
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+}

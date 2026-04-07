@@ -1,0 +1,115 @@
+.page-home {
+  padding: 2rem 0;
+}
+
+.hero {
+  display: grid;
+  gap: 2rem;
+  padding: 3rem 2rem;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #f0fdf4 0%, #fef4e6 100%);
+  box-shadow: 0 16px 40px rgba(34, 197, 94, 0.12);
+  margin-top: 1.5rem;
+  border: 1px solid #dcfce7;
+}
+
+.hero-copy {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 16px 40px rgba(34, 197, 94, 0.18);
+  border: 2px solid #dcfce7;
+}
+
+.home-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.75rem 1.2rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #dcfce7 0%, #fef3c7 100%);
+  color: #166534;
+  font-size: 0.95rem;
+  font-weight: 800;
+  width: fit-content;
+  box-shadow: 0 4px 12px rgba(34, 197, 94, 0.15);
+}
+
+.hero-copy h1 {
+  margin: 0;
+  font-size: clamp(2.4rem, 3.8vw, 4.8rem);
+  line-height: 1.02;
+  color: #166534;
+}
+
+.hero-copy p {
+  margin: 0;
+  max-width: 44rem;
+  color: #3d5941;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f9fdf6 100%);
+  border-radius: 18px;
+  padding: 2rem;
+  box-shadow: 0 8px 20px rgba(34, 197, 94, 0.1);
+  border: 1px solid #dcfce7;
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(34, 197, 94, 0.15);
+  border-color: #bbf7d0;
+}
+
+.feature-card h3 {
+  margin: 0 0 0.75rem;
+  color: #166534;
+  font-weight: 700;
+}
+
+.feature-card p {
+  margin: 0;
+  color: #3d5941;
+}
+
+
+@media (min-width: 1024px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .features-grid {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 900px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    padding: 2rem 1.25rem;
+  }
+}
